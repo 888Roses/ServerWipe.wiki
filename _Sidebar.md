@@ -6,3 +6,7 @@
     <summary>Foundation</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#">Role</a>
 </details>
+<details>
+    <summary>In-Game</summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/888Roses/ServerWipe/wiki/role">role</a>
+</details>
