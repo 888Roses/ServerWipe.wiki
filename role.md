@@ -16,7 +16,7 @@ The identifier of the role to use.
 #### Example:
 ```mcfunction
 # Sets the role of the player executing the command to "server_swipe:steve".
-server_swipe role set @s server_swipe:steve
+server_wipe role set @s server_swipe:steve
 ```
 
 ## `remove`
@@ -31,7 +31,7 @@ The player to remove the role of. The entity should always be a player.
 #### Example:
 ```mcfunction
 # Removes the role of the player executing the command.
-server_swipe role remove @s
+server_wipe role remove @s
 ```
 
 ## `get`
@@ -46,5 +46,5 @@ The player to get the role of.
 #### Example:
 ```mcfunction
 # Gets information about the role of the player executing the command.
-server_swipe role get @s
+server_wipe role get @s
 ```
