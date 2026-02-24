@@ -4,7 +4,7 @@
 </details>
 <details>
     <summary>Foundation</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#">Role</a>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#">Role (Not Finished)</a>
 </details>
 <details>
     <summary>In-Game</summary>
